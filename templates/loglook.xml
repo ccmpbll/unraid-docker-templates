@@ -32,6 +32,8 @@ Web interface: http://UNRAID_IP:8000</Overview>
   <DonateLink/>
   <Requires/>
   <Changes>
+###2026-11-27
+- Update for loglook 2026.11.27c: new logo (orange, with a magnifier), also used for the favicon and this icon
 ###2026-11-06
 - Update for loglook 2026.11.06: fixes a 503 "sources.yml is not usable" on the first requests after a restart, when several arrived together while the file was still being read. Nothing to set up
 ###2026-11-05
